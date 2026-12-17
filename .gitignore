@@ -1,0 +1,13 @@
+# Secrets & environment variables
+.env
+.env.local
+
+# Dependencies & build artifacts
+node_modules/
+__pycache__/
+.venv/
+
+# OS & Editor junk
+.DS_Store
+.vscode/
+*.log
