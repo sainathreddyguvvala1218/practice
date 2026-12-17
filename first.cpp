@@ -1,6 +1,6 @@
 #include<iostream>
 int main(){
-    int x=70;
+    int x=30;
     cout<<"hello world!";
     return 0;
 }
